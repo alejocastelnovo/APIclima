@@ -1,6 +1,6 @@
 const urlBase = 'https://api.openweathermap.org/data/2.5/weather'  // URL base de la API de OpenWeatherMap
 
-const API_KEY = 'e2da55cd398ce1c87b49ef8ffa5bff4e'  // API KEY de OpenWeatherMap
+const API_KEY = ''  // API KEY de OpenWeatherMap
 
 const difKelvin = 273.15;  // Diferencia entre Kelvin y Celsius
 
